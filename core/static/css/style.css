@@ -1,0 +1,24 @@
+/* Add any custom CSS for your diary app here */
+
+.navbar-brand {
+    font-weight: bold;
+    color: #6c63ff !important;
+}
+
+.mood-badge {
+    font-size: 0.8rem;
+    padding: 0.25rem 0.5rem;
+}
+
+.entry-card {
+    transition: transform 0.2s;
+}
+
+.entry-card:hover {
+    transform: translateY(-2px);
+}
+
+.sidebar {
+    background-color: #f8f9fa;
+    min-height: calc(100vh - 56px);
+}
